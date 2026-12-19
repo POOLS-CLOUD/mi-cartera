@@ -1,8 +1,9 @@
 {
-  "versionCode": 11,
-  "versionName": "1.10",
+  "versionCode": 12,
+  "versionName": "1.11",
   "url": "https://pools-cloud.github.io/mi-cartera/apk/MiCartera.apk",
   "cambios": [
-    "Señales: nueva columna «Señal según Cava» con COMPRA, VIGILAR, ESPERAR o VENTA, su motivo y cómo le fue en la prueba histórica"
+    "Señales: nueva columna «Fiabilidad» con el % de acierto de cada señal en la prueba histórica (desde 2008) frente a una semana cualquiera",
+    "Corregido: la prima de los bonos basura podía quedarse sin dato si Yahoo fechaba las semanas en días distintos"
   ]
 }

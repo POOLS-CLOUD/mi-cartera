@@ -1,10 +1,11 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
+  "versionCode": 9,
+  "versionName": "1.8",
   "url": "https://pools-cloud.github.io/mi-cartera/apk/MiCartera.apk",
   "cambios": [
-    "Herramientas de dibujo en el gráfico: tendencia, rayo, horizontal, vertical, canal, rectángulo, Fibonacci, medir, texto y pincel",
-    "Color, imán, ocultar, deshacer y borrar dibujos; se guardan por valor",
-    "El logo de TradingView abre ese valor en TradingView"
+    "Indicadores en el gráfico: medias SMA y EMA con el periodo que quieras, Bollinger, RSI y MACD",
+    "Resultado neto: valor de la cuenta menos lo que has aportado",
+    "Precio medio de compra de cada posición e importes también en dólares",
+    "El gráfico carga más historia para que la media de 200 sesiones salga completa"
   ]
 }

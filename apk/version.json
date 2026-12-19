@@ -1,11 +1,10 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
+  "versionCode": 10,
+  "versionName": "1.9",
   "url": "https://pools-cloud.github.io/mi-cartera/apk/MiCartera.apk",
   "cambios": [
-    "Indicadores en el gráfico: medias SMA y EMA con el periodo que quieras, Bollinger, RSI y MACD",
-    "Resultado neto: valor de la cuenta menos lo que has aportado",
-    "Precio medio de compra de cada posición e importes también en dólares",
-    "El gráfico carga más historia para que la media de 200 sesiones salga completa"
+    "Nueva sección «Señales · método José Luis Cava»: condiciones de suelo (dólar, prima de los bonos basura, VIX, balance del Banco de China) y la «trampa» semanal de cada valor",
+    "Semáforo verde solo si se cumple todo; franja «ALERTA CAVA !!!!» arriba cuando ocurre",
+    "Puedes añadir valores a vigilar; al pulsar uno se abre su gráfico con las líneas de la trampa y del origen del tramo"
   ]
 }

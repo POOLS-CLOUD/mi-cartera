@@ -1,10 +1,10 @@
 {
-  "versionCode": 15,
-  "versionName": "1.14",
+  "versionCode": 16,
+  "versionName": "1.15",
   "url": "https://pools-cloud.github.io/mi-cartera/apk/MiCartera.apk",
   "cambios": [
-    "Nueva sección «Estrategias»: eliges la estrategia n.º 1 (IA 2027), pones cuánto quieres invertir y calcula importes por empresa y por tramo, en euros y dólares, acciones y precios de entrada",
-    "«Simular la estrategia»: compra el tramo 1 a precio de mercado y deja los tramos 2 y 3 esperando; se compran solos si el precio baja a su nivel; la liquidez no se toca",
-    "Simulación: varias simulaciones numeradas con fecha, botón «Vender» a precio de mercado, «Cerrar simulación» con histórico y «Borrar»"
+    "Simulación: elige entre todas las empresas o solo las que cumplen el filtro de Fundamentales",
+    "Opción «★ Todas las que cumplen»: reparte el importe a partes iguales entre ellas a precio de mercado",
+    "Importe en € o $ y precio «A mercado» o «Precio fijado»"
   ]
 }

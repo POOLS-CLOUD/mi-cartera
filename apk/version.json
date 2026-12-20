@@ -1,10 +1,10 @@
 {
-  "versionCode": 14,
-  "versionName": "1.13",
+  "versionCode": 15,
+  "versionName": "1.14",
   "url": "https://pools-cloud.github.io/mi-cartera/apk/MiCartera.apk",
   "cambios": [
-    "Nueva sección «Simulación»: cartera ficticia para probar compras sin tocar IBKR",
-    "Eliges la empresa en un desplegable (ticker, nombre y precio) y compras por importe (p. ej. 1000 $, con fracciones) o por número de acciones",
-    "Balance en euros al momento: invertido, valor, ganancia total y del día; botón «Simular» en cada fila de Fundamentales"
+    "Nueva sección «Estrategias»: eliges la estrategia n.º 1 (IA 2027), pones cuánto quieres invertir y calcula importes por empresa y por tramo, en euros y dólares, acciones y precios de entrada",
+    "«Simular la estrategia»: compra el tramo 1 a precio de mercado y deja los tramos 2 y 3 esperando; se compran solos si el precio baja a su nivel; la liquidez no se toca",
+    "Simulación: varias simulaciones numeradas con fecha, botón «Vender» a precio de mercado, «Cerrar simulación» con histórico y «Borrar»"
   ]
 }

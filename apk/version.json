@@ -1,10 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "1.15",
+  "versionCode": 17,
+  "versionName": "1.16",
   "url": "https://pools-cloud.github.io/mi-cartera/apk/MiCartera.apk",
   "cambios": [
-    "Simulación: elige entre todas las empresas o solo las que cumplen el filtro de Fundamentales",
-    "Opción «★ Todas las que cumplen»: reparte el importe a partes iguales entre ellas a precio de mercado",
-    "Importe en € o $ y precio «A mercado» o «Precio fijado»"
+    "Fundamentales y Simulación: añadidas Tesla (TSLA) y SpaceX (SPCX); ahora son 61 empresas"
   ]
 }

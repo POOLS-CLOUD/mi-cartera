@@ -1,9 +1,10 @@
 {
-  "versionCode": 13,
-  "versionName": "1.12",
+  "versionCode": 14,
+  "versionName": "1.13",
   "url": "https://pools-cloud.github.io/mi-cartera/apk/MiCartera.apk",
   "cambios": [
-    "Nueva sección «Fundamentales» debajo de Señales: PER 2027/2028, EV/EBITDA, crecimiento del beneficio, flujo de caja libre, deuda neta y ROIC de 60 empresas (tu lista y las de Bolsazone)",
-    "Filtro mecánico «Cumple / No cumple» con umbrales fijos (no es una recomendación), filtros por lista, orden por columna y gráfico al pulsar una fila"
+    "Nueva sección «Simulación»: cartera ficticia para probar compras sin tocar IBKR",
+    "Eliges la empresa en un desplegable (ticker, nombre y precio) y compras por importe (p. ej. 1000 $, con fracciones) o por número de acciones",
+    "Balance en euros al momento: invertido, valor, ganancia total y del día; botón «Simular» en cada fila de Fundamentales"
   ]
 }

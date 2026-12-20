@@ -1,9 +1,9 @@
 {
-  "versionCode": 12,
-  "versionName": "1.11",
+  "versionCode": 13,
+  "versionName": "1.12",
   "url": "https://pools-cloud.github.io/mi-cartera/apk/MiCartera.apk",
   "cambios": [
-    "Señales: nueva columna «Fiabilidad» con el % de acierto de cada señal en la prueba histórica (desde 2008) frente a una semana cualquiera",
-    "Corregido: la prima de los bonos basura podía quedarse sin dato si Yahoo fechaba las semanas en días distintos"
+    "Nueva sección «Fundamentales» debajo de Señales: PER 2027/2028, EV/EBITDA, crecimiento del beneficio, flujo de caja libre, deuda neta y ROIC de 60 empresas (tu lista y las de Bolsazone)",
+    "Filtro mecánico «Cumple / No cumple» con umbrales fijos (no es una recomendación), filtros por lista, orden por columna y gráfico al pulsar una fila"
   ]
 }
